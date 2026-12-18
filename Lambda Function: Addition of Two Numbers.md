@@ -17,6 +17,7 @@ f = lambda a, b,c: a+b+c
 print(f(i, j,z))
 ```
 ## Output
+<img width="517" height="371" alt="image" src="https://github.com/user-attachments/assets/f0b4bb46-96ef-4dff-ae26-6552e6cb5849" />
 
 ## Result
 Thus,the Python program that defines a lambda function which takes two arguments a and b, and returns their sum is created successfully.
